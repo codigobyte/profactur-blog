@@ -1,6 +1,6 @@
 ---
 title: 'IA en ProFactur: preguntale a tu facturación en español'
-description: 'ProFactur suma dos formas de usar inteligencia artificial: un asistente integrado con el proveedor que elijas y la conexión de tu Claude o ChatGPT vía MCP. Solo lectura, con tu autorización y sin costo adicional.'
+description: 'ProFactur suma IA: asistente integrado con el proveedor que elijas y conexión MCP para Claude o ChatGPT. Consultas en español, solo lectura, sin costo extra.'
 publishedAt: 2026-08-04
 category: 'Integraciones y API'
 tags:
@@ -24,7 +24,7 @@ draft: false
 
 ¿Cuánto facturé este mes? ¿Quién me debe plata? ¿Cuál fue mi producto más vendido? Hasta ahora, responder esas preguntas era abrir reportes, filtrar fechas y cruzar pantallas. Desde hoy podés **preguntárselo a ProFactur en español y obtener la respuesta al instante** — con la inteligencia artificial que vos elijas.
 
-Son dos funciones distintas, y las dos comparten el mismo principio: **tus datos se consultan en modo solo lectura, con tu autorización explícita y sin costo adicional de ProFactur**.
+Son dos funciones distintas dentro del mismo [sistema de facturación electrónica](/blog/como-elegir-sistema-de-facturacion) integrado con ARCA que ya usás todos los días, y las dos comparten el mismo principio: **tus datos se consultan en modo solo lectura, con tu autorización explícita y sin costo adicional de ProFactur**.
 
 ## Asistente integrado: elegís vos el proveedor de IA
 
@@ -57,7 +57,7 @@ La conexión no expone tu base de datos: expone un conjunto cerrado de consultas
 
 | Consulta | Qué responde |
 | --- | --- |
-| Resumen de ventas | Facturación por período, según comprobantes con CAE |
+| Resumen de ventas | Facturación por período, solo [comprobantes con CAE](/blog/que-es-el-cae) — cuadra con lo informado a ARCA |
 | Estado de cobranzas | Qué cobraste y qué está pendiente |
 | Cuentas por cobrar | Quién te debe y cuánto, al día de hoy |
 | Productos más vendidos | Ranking por unidades o importe |
@@ -67,11 +67,13 @@ La conexión no expone tu base de datos: expone un conjunto cerrado de consultas
 
 Nada más. No hay forma de pedirle otra cosa, porque las consultas que no existen no se pueden invocar.
 
+Una aclaración para no confundir herramientas: esto no reemplaza a la [API de facturación electrónica](/blog/api-de-facturacion-electronica). La API automatiza la emisión de comprobantes desde tus sistemas; la conexión MCP te deja *preguntar* sobre tu negocio desde tu IA. Son complementarias.
+
 ## La seguridad, primero
 
 Sabemos que conectarle una IA a tu facturación genera preguntas. Estas son las reglas con las que está construido, y ninguna es opcional:
 
-- **Solo lectura, por diseño.** No existe ninguna operación de escritura: la IA no puede emitir comprobantes, modificar clientes ni tocar tu stock. No es una restricción configurable que alguien pueda desactivar — las herramientas de escritura directamente no existen.
+- **Solo lectura, por diseño.** No existe ninguna operación de escritura: la IA no puede [emitir facturas electrónicas](/blog/como-hacer-una-factura-electronica), modificar clientes ni tocar tu stock. No es una restricción configurable que alguien pueda desactivar — las herramientas de escritura directamente no existen.
 - **Consentimiento explícito.** La conexión no funciona hasta que vos la autorizás desde tu cuenta, y podés retirar ese consentimiento cuando quieras. Retirarlo revoca al instante todas las conexiones activas.
 - **Aislamiento total entre empresas.** Cada conexión queda atada a una sola empresa. Las consultas no aceptan identificadores de otras cuentas: no existe forma de que una conexión vea datos ajenos, ni por error ni a propósito.
 - **Auditoría completa.** Cada consulta que hace la IA queda registrada: qué se preguntó, cuándo y con qué conexión. Ese registro es inmutable y lo podés revisar.
@@ -82,5 +84,7 @@ Las dos funciones se activan desde la configuración de tu cuenta de ProFactur:
 
 1. **Asistente integrado:** elegí tu proveedor (OpenAI, Claude o Gemini), pegá tu clave de API y seleccioná el modelo. Desde ese momento el asistente responde en la propia interfaz de ProFactur.
 2. **Conexión Claude/ChatGPT:** generá tu conexión desde la sección de conexiones IA, agregá ProFactur como conector en Claude.ai o ChatGPT y autorizá el acceso. La primera pregunta la podés hacer un minuto después.
+
+Las dos funciones ya están disponibles para todas las empresas que facturan con ProFactur en Argentina. Y si todavía no lo usás, [creá tu cuenta](https://profactur.com/registro) y probá el asistente con tus propios datos.
 
 > La IA más útil no es la que más promete, sino la que responde con tus datos reales y no puede romper nada. Así está construida la IA de ProFactur: solo lectura, con tu permiso y con el proveedor que vos elijas.
