@@ -8,7 +8,7 @@ tags:
   - Punto de venta
   - Comercios
   - Gestión
-author: 'Martín Aquino'
+author: 'Valentina Ríos'
 faqs:
   - q: '¿Cada sucursal necesita su propio punto de venta en ARCA?'
     a: 'Es lo recomendable: un punto de venta por local, asociado a su domicilio, mantiene la numeración de cada sucursal separada y permite saber qué se vendió en cada una con solo mirar el comprobante. El alta es gratuita y se hace online.'

@@ -8,7 +8,7 @@ tags:
   - Excel
   - Sistema de facturación
   - Gestión
-author: 'Martín Aquino'
+author: 'Victoria Suárez'
 faqs:
   - q: '¿Puedo facturar ante ARCA desde Excel?'
     a: 'No. Excel no emite comprobantes fiscales: la factura electrónica requiere autorización de ARCA (CAE) que se obtiene por Comprobantes en Línea, el Facturador Móvil o un sistema conectado por web services. La planilla solo puede registrar lo que facturaste por otro canal.'

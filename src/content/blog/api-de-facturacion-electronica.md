@@ -8,7 +8,7 @@ tags:
   - Automatización
   - Web Services
   - Integraciones
-author: 'Martín Aquino'
+author: 'Valentina Ríos'
 faqs:
   - q: '¿Qué es una API de facturación electrónica?'
     a: 'Una interfaz que permite que tu sistema (tienda online, ERP, app propia) emita comprobantes autorizados por ARCA mediante código, sin intervención humana: tu software envía los datos de la venta y recibe la factura con su CAE.'

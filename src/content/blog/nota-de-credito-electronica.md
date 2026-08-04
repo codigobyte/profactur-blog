@@ -8,7 +8,7 @@ tags:
   - Comprobantes
   - ARCA
   - Devoluciones
-author: 'Martín Aquino'
+author: 'Valentina Ríos'
 faqs:
   - q: '¿Qué es una nota de crédito?'
     a: 'Es el comprobante fiscal que resta importe a una factura ya emitida: documenta devoluciones, descuentos posteriores, bonificaciones o la anulación total del comprobante original. Es el único mecanismo válido para corregir una factura electrónica autorizada.'

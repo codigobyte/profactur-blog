@@ -8,7 +8,7 @@ tags:
   - Comprobantes en Línea
   - Sistema de facturación
   - ARCA
-author: 'Martín Aquino'
+author: 'Valentina Ríos'
 faqs:
   - q: '¿Las facturas de un sistema privado valen lo mismo que las de ARCA?'
     a: 'Sí, exactamente lo mismo. Todo comprobante electrónico — se emita por Comprobantes en Línea o por un sistema conectado por web services — lo autoriza ARCA con su CAE. El sistema privado no reemplaza a ARCA: se conecta con ARCA.'

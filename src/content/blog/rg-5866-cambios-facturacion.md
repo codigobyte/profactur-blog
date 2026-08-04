@@ -8,7 +8,7 @@ tags:
   - ARCA
   - Comprobantes
   - Consumidor final
-author: 'Martín Aquino'
+author: 'Valentina Ríos'
 faqs:
   - q: '¿Desde cuándo rige la RG 5866/2026?'
     a: 'Desde el 1 de julio de 2026 para el régimen general. Algunas obligaciones sectoriales tienen cronograma escalonado: aseguradoras desde septiembre de 2026, entidades financieras entre octubre y diciembre, y operaciones específicas hasta marzo de 2027.'

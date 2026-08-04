@@ -8,7 +8,7 @@ tags:
   - Conservación
   - Documentación
   - ARCA
-author: 'Martín Aquino'
+author: 'Victoria Suárez'
 faqs:
   - q: '¿Cuántos años hay que guardar las facturas?'
     a: 'La regla práctica es 10 años. La normativa comercial (Código Civil y Comercial, art. 328) exige conservar la documentación respaldatoria por 10 años, y la normativa fiscal obliga a mantenerla mientras el impuesto no esté prescripto — plazo que con suspensiones e interrupciones puede extenderse. 10 años cubre ambos frentes.'

@@ -9,7 +9,7 @@ tags:
   - CAE
   - Punto de venta
   - ARCA
-author: 'Martín Aquino'
+author: 'Santiago Pérez'
 faqs:
   - q: '¿Por qué no me aparece Comprobantes en Línea en ARCA?'
     a: 'Porque el servicio no está adherido a tu clave fiscal. Entrá al "Administrador de Relaciones de Clave Fiscal", buscá "Comprobantes en Línea" y adherilo. Al volver a ingresar, el servicio aparece en tu panel.'

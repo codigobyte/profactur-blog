@@ -8,7 +8,7 @@ tags:
   - Categorías
   - Recategorización
   - ARCA
-author: 'Martín Aquino'
+author: 'Victoria Suárez'
 faqs:
   - q: '¿Cuánto puede facturar un monotributista en 2026?'
     a: 'Hasta $108.357.084,05 anuales, el tope de la categoría K vigente desde febrero de 2026. La categoría más baja (A) admite hasta $10.277.988,13. Superar el tope de la K implica la exclusión del régimen.'

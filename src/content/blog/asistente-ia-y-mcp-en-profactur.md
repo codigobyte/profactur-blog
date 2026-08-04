@@ -9,7 +9,7 @@ tags:
   - MCP
   - Claude
   - ChatGPT
-author: 'Martín Aquino'
+author: 'Victoria Suárez'
 faqs:
   - q: '¿Cuánto cuesta usar la IA en ProFactur?'
     a: 'ProFactur no cobra nada adicional por ninguna de las dos funciones. El asistente integrado usa tu propia clave de API (el consumo lo pagás directo a OpenAI, Anthropic o Google según sus tarifas), y la conexión MCP usa la cuenta de Claude.ai o ChatGPT que ya tenés.'

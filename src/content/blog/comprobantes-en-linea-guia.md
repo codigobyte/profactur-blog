@@ -8,7 +8,7 @@ tags:
   - ARCA
   - Factura electrónica
   - Clave fiscal
-author: 'Martín Aquino'
+author: 'Santiago Pérez'
 faqs:
   - q: '¿Comprobantes en Línea es gratis?'
     a: 'Sí, es el servicio oficial y gratuito de ARCA para emitir comprobantes electrónicos uno por uno desde el navegador. Solo necesitás clave fiscal nivel 3 y un punto de venta habilitado.'

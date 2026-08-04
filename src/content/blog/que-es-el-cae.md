@@ -8,7 +8,7 @@ tags:
   - ARCA
   - Validez fiscal
   - Código QR
-author: 'Martín Aquino'
+author: 'Santiago Pérez'
 faqs:
   - q: '¿Qué significa CAE?'
     a: 'Código de Autorización Electrónico. Es el número de 14 dígitos con el que ARCA autoriza cada comprobante electrónico en el momento de la emisión. Sin CAE, la factura no tiene validez fiscal.'

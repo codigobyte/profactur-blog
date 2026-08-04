@@ -8,7 +8,7 @@ tags:
   - Recategorización
   - Exclusión
   - Límites de facturación
-author: 'Martín Aquino'
+author: 'Santiago Pérez'
 faqs:
   - q: '¿Superar el tope de mi categoría me saca del monotributo?'
     a: 'No. Si superás el tope de tu categoría pero seguís por debajo del tope máximo del régimen ($108.357.084 anuales, categoría K, vigente hasta julio de 2026), lo que corresponde es recategorizarte a la categoría que refleje tus ingresos. La exclusión ocurre recién al superar el tope de la K o algún parámetro máximo.'

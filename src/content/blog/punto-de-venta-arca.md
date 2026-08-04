@@ -8,7 +8,7 @@ tags:
   - ARCA
   - Comprobantes en Línea
   - Web Services
-author: 'Martín Aquino'
+author: 'Victoria Suárez'
 faqs:
   - q: '¿Cuánto cuesta dar de alta un punto de venta en ARCA?'
     a: 'Nada. El trámite es gratuito, se hace online con clave fiscal desde el servicio "Administración de puntos de venta y domicilios" y la habilitación es inmediata.'

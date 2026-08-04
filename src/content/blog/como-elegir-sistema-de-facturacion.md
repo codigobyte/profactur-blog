@@ -8,7 +8,7 @@ tags:
   - Sistema de facturación
   - Software de gestión
   - Pymes
-author: 'Martín Aquino'
+author: 'Santiago Pérez'
 faqs:
   - q: '¿Qué es lo mínimo que debe tener un sistema de facturación en Argentina?'
     a: 'Emisión de todos los comprobantes que tu condición fiscal exige (facturas, notas de crédito y débito) autorizados por ARCA vía web services, validación del receptor contra el padrón y respaldo de lo emitido. Sin eso, no es un sistema de facturación: es un generador de PDFs.'

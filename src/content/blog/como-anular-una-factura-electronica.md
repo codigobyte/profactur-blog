@@ -8,7 +8,7 @@ tags:
   - Notas de crédito
   - Errores de facturación
   - ARCA
-author: 'Martín Aquino'
+author: 'Santiago Pérez'
 faqs:
   - q: '¿Se puede borrar una factura electrónica emitida por error?'
     a: 'No. Una vez que ARCA otorga el CAE, el comprobante queda registrado de forma definitiva. La única manera válida de dejarlo sin efecto es emitir una nota de crédito por el importe total, con la misma letra y referenciando la factura original.'

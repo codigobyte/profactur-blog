@@ -8,7 +8,7 @@ tags:
   - Comprobantes en Línea
   - ARCA
   - CAE
-author: 'Martín Aquino'
+author: 'Valentina Ríos'
 faqs:
   - q: '¿La factura electrónica es obligatoria en Argentina?'
     a: 'Sí. Desde 2019 la emisión electrónica es obligatoria para casi todos los contribuyentes: responsables inscriptos, monotributistas y exentos. Las excepciones son puntuales y la RG 5866/2026, vigente desde julio de 2026, reordenó el régimen general manteniendo esa obligación.'
